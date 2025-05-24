@@ -6,6 +6,7 @@ It allows for wider usage of multilanguage, since critical otherwise smaller dat
 ## Version number
 
 The version number is at one digit higher than the actual Moodle Minor version. E.g. if Moodle 4.5.5 is released with 2024100705.00, Moodle 4.5.5 for CABI should be 2024100706.00.
+The release shall then be called '4.5.5 for CABI (Build: 20250610)' having as build the day of delivery.
 
 ## Testing
 
