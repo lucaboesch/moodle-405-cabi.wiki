@@ -29,3 +29,6 @@ This touches mod/data/db/install.xml#2, mod/data/db/install.xml#11, mod/choice/d
 
 `MDL-83985 mod_feedback: change name, item name to 1333 chars`
 This touches mod/feedback/db/install.xml#2, mod/feedback/db/install.xml#11, mod/feedback/db/install.xml#53, mod/feedback/db/upgrade.php#43, mod/feedback/item/captcha/captcha_form.php#36, mod/feedback/item/info/info_form.php#42, mod/feedback/item/numeric/numeric_form.php#37, mod/feedback/item/textarea/textarea_form.php#36, mod/feedback/item/textfield/textfield_form.php#36, mod/feedback/mod_form.php#47, mod/feedback/version.php#27
+
+`MDL-83985 mod_folder: change name to 1333 chars`
+This touches mod/folder/db/install.xml#2, mod/data/db/install.xml#11, mod/folder/db/upgrade.php#46, mod/choice/db/upgrade.php#60, mod/folder/mod_form.php#46, mod/folder/version.php#27
