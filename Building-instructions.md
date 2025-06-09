@@ -3,6 +3,7 @@
 Implement all commits. Commit messages are
 
 `Raise Moodle version number for CABI.`
+in this commit, change $version and $release in version.php and modify .github/workflows/push.yml
 
 `MDL-83985 core: change badges, grade_items, course_sections to 1333 char`
 
