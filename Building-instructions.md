@@ -6,7 +6,7 @@ Implement all commits. Commit messages are
 in this commit, change $version and $release in version.php and modify .github/workflows/push.yml
 
 `MDL-83985 core: change badges, grade_items, course_sections to 1333 char`
-This touches badges/classes/form/badge.php, course/editsection_form.php, course/format/classes/local/sectionactions.php, course/format/tests/local/sectionactions_test.php, lib/db/install.xml, lib/db/upgrade.php
+This touches badges/classes/form/badge.php#61, badges/classes/form/badge.php#105, course/editsection_form.php#40, course/format/classes/local/sectionactions.php#355, course/format/classes/local/sectionactions.php#356, course/format/tests/local/sectionactions_test.php#649, lib/db/install.xml#2, lib/db/install.xml#383, lib/db/install.xml#1994, lib/db/install.xml#2146, lib/db/install.xml#3175, lib/db/install.xml#3181, lib/db/upgrade.php
 
 `MDL-83985 tool_recyclebin: change module names to 1333 chars`
 This touches admin/tool/recyclebin/db/install.xml, admin/tool/recyclebin/db/upgrade.php, admin/tool/recyclebin/version.php
