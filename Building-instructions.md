@@ -1,6 +1,7 @@
 * In the first commit, in .github/workflows/push.yml add - MOODLE_405_STABLE-CABI to branches-ignore: to avoid having full Github Action runs at every push. It would consume away your given time in fast time. Raise the $version in version.php. Adopt the $release in version.php.
 
-Implement all commits. Commit messages are
+Implement all commits. For Moodle upstream, they are shown in https://github.com/moodle/moodle/commit/bd36c6495eaa597bf3f062e05bf9691c1676df3d.
+Commit messages are
 
 `Raise Moodle version number for CABI.`
 in this commit, change $version and $release in version.php and modify .github/workflows/push.yml
@@ -25,3 +26,6 @@ This touches mod/choice/db/install.xml#2, mod/choice/db/install.xml#11, mod/choi
 
 `MDL-83985 mod_data: change name to 1333 chars`
 This touches mod/data/db/install.xml#2, mod/data/db/install.xml#11, mod/choice/db/upgrade.php#43, mod/choice/db/upgrade.php#77, mod/data/mod_form.php#25, mod/data/version.php#27
+
+`MDL-83985 mod_feedback: change name, item name to 1333 chars`
+This touches mod/feedback/db/install.xml#2
