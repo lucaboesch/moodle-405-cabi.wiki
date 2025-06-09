@@ -56,3 +56,24 @@ This touches mod/lti/db/install.xml#2, mod/lti/db/install.xml#11, mod/lti/db/upg
 
 `MDL-83985 mod_page: change name to 1333 chars`
 This touches mod/page/db/install.xml#2, mod/page/db/install.xml#11, mod/page/db/upgrade.php#46, mod/page/db/upgrade.php#60, mod/page/mod_form.php#49, mod/page/version.php#27
+
+`MDL-83985 mod_quiz: change name to 1333 chars`
+This touches mod/quiz/db/install.xml#2, mod/quiz/db/install.xml#11, mod/quiz/db/upgrade.php#139, mod/quiz/mod_form.php#83, mod/quiz/version.php#27
+
+`MDL-83985 mod_resource: change name to 1333 chars`
+This touches mod/resource/db/install.xml#2, mod/resource/db/install.xml#11, mod/resource/db/upgrade.php#46, mod/resource/db/upgrade.php#60, mod/resource/mod_form.php#57, mod/resource/version.php#27
+
+`MDL-83985 mod_scorm: change name to 1333 chars`
+This touches mod/scorm/db/install.xml#2, mod/scorm/db/install.xml#11, mod/scorm/db/upgrade.php#199, mod/scorm/mod_form.php#46, mod/scorm/version.php#27
+
+`MDL-83985 mod_subsection: change name to 1333 chars`
+This touches mod/subsection/db/install.xml#2, mod/subsection/db/install.xml#11, mod/subsection/db/upgrade.php#48, mod/subsection/mod_form.php#67, mod/subsection/version.php#27
+
+`MDL-83985 mod_url: change name to 1333 chars`
+This touches mod/url/db/install.xml#2, mod/url/db/install.xml#11, mod/url/db/upgrade.php#46, mod/url/db/upgrade.php#71, mod/url/mod_form.php#48, mod/url/version.php#27
+
+`MDL-83985 mod_wiki: change name to 1333 chars`
+This touches mod/wiki/db/install.xml#2, mod/wiki/db/install.xml#11, mod/wiki/db/upgrade.php#39, mod/wiki/db/upgrade.php#54, mod/wiki/mod_form.php#56, mod/wiki/version.php#27
+
+`MDL-83985 mod_workshop: change name to 1333 chars`
+This touches mod/workshop/db/install.xml#2, mod/workshop/db/install.xml#11, mod/workshop/db/upgrade.php#36, mod/workshop/db/upgrade.php#50, mod/workshop/mod_form.php#75, mod/workshop/version.php#27
