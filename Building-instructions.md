@@ -15,10 +15,10 @@ This touches admin/tool/recyclebin/db/install.xml#2, admin/tool/recyclebin/db/in
 This touches mod/assign/db/install.xml#2, mod/assign/db/install.xml#11, mod/assign/db/upgrade.php#115, mod/assign/mod_form.php#57, mod/assign/version.php#28
 
 `MDL-83985 mod_bigbluebuttonbn: change name to 1333 chars`
-This touches mod/bigbluebuttonbn/db/install.xml, mod/bigbluebuttonbn/db/upgrade.php, mod/bigbluebuttonbn/version.php
+This touches mod/bigbluebuttonbn/db/install.xml#2, mod/bigbluebuttonbn/db/install.xml#12, mod/bigbluebuttonbn/db/upgrade.php, mod/bigbluebuttonbn/version.php
 
 `MDL-83985 mod_book: change name, chapter title to 1333 chars`
-This touches mod/book/db/install.xml, mod/book/db/upgrade.php, mod/book/edit_form.php, mod/book/mod_form.php, mod/book/version.php
+This touches mod/book/db/install.xml#2, mod/book/db/install.xml#11, mod/book/db/install.xml#32, mod/book/db/upgrade.php#31, mod/book/db/upgrade.php#45, mod/book/edit_form.php#59, mod/book/edit_form.php#62, mod/book/mod_form.php#48, mod/book/version.php#28
 
 `MDL-83985 mod_choice: change name to 1333 chars`
 This touches mod/choice/db/install.xml, mod/choice/db/upgrade.php, mod/choice/mod_form.php, mod/choice/version.php
