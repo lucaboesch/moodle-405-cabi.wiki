@@ -35,3 +35,24 @@ This touches mod/folder/db/install.xml#2, mod/data/db/install.xml#11, mod/folder
 
 `MDL-83985 mod_forum: change name to 1333 chars`
 This touches mod/forum/db/install.xml#2, mod/forum/db/install.xml#12, mod/forum/db/upgrade.php#62, mod/forum/mod_form.php#49, mod/forum/version.php#27
+
+`MDL-83985 mod_glossary: change name to 1333 chars`
+This touches mod/glossary/db/install.xml#2, mod/glossary/db/install.xml#11, mod/glossary/db/upgrade.php#43, mod/glossary/db/upgrade.php#61, mod/glossary/mod_form.php#25, mod/glossary/version.php#27
+
+`MDL-83985 mod_h5pactivity: change name to 1333 chars`
+This touches mod/h5pactivity/db/install.xml#2, mod/h5pactivity/db/install.xml#11, mod/h5pactivity/db/upgrade.php#49, mod/h5pactivity/db/upgrade.php#78, mod/h5pactivity/mod_form.php#62, mod/h5pactivity/version.php#28
+
+`MDL-83985 mod_imscp: change name to 1333 chars`
+This touches mod/imscp/db/install.xml#2, mod/imscp/db/install.xml#11, mod/imscp/db/upgrade.php#30, mod/imscp/db/upgrade.php#44, mod/imscp/mod_form.php#56, mod/imscp/version.php#27
+
+`MDL-83985 mod_label: change name to 1333 chars`
+This touches mod/label/db/install.xml#2, mod/label/db/install.xml#11, mod/label/db/upgrade.php#47, mod/label/db/upgrade.php#68, mod/label/mod_form.php#42, mod/label/mod_form.php#48, mod/label/version.php#27
+
+`MDL-83985 mod_lesson: change name to 1333 chars`
+This touches mod/lesson/db/install.xml#2, mod/lesson/db/install.xml#11, mod/lesson/db/upgrade.php#51, mod/lesson/db/upgrade.php#65, mod/lesson/mod_form.php#97, mod/lesson/version.php#27
+
+`MDL-83985 mod_lti: change name to 1333 chars`
+This touches mod/lti/db/install.xml#2, mod/lti/db/install.xml#11, mod/lti/db/upgrade.php#127, mod/lti/mod_form.php#139, mod/lti/version.php#27
+
+`MDL-83985 mod_page: change name to 1333 chars`
+This touches mod/page/db/install.xml#2, mod/page/db/install.xml#11, mod/page/db/upgrade.php#46, mod/page/db/upgrade.php#60, mod/page/mod_form.php#49, mod/page/version.php#27
