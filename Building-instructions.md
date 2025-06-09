@@ -2,10 +2,10 @@
 
 Implement all commits. Commit messages are
 
-Raise Moodle version number for CABI.
-MDL-83985 core: change badges, grade_items, course_sections to 1333 char
-MDL-83985 tool_recyclebin: change module names to 1333 chars
-MDL-83985 mod_assign: change name to 1333 chars
-MDL-83985 mod_bigbluebuttonbn: change name to 1333 chars
-MDL-83985 mod_book: change name, chapter title to 1333 chars
-MDL-83985 mod_choice: change name to 1333 chars
+`Raise Moodle version number for CABI.`
+`MDL-83985 core: change badges, grade_items, course_sections to 1333 char`
+`MDL-83985 tool_recyclebin: change module names to 1333 chars`
+`MDL-83985 mod_assign: change name to 1333 chars`
+`MDL-83985 mod_bigbluebuttonbn: change name to 1333 chars`
+`MDL-83985 mod_book: change name, chapter title to 1333 chars`
+`MDL-83985 mod_choice: change name to 1333 chars`
