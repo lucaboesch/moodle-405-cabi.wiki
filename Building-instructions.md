@@ -32,3 +32,6 @@ This touches mod/feedback/db/install.xml#2, mod/feedback/db/install.xml#11, mod/
 
 `MDL-83985 mod_folder: change name to 1333 chars`
 This touches mod/folder/db/install.xml#2, mod/data/db/install.xml#11, mod/folder/db/upgrade.php#46, mod/choice/db/upgrade.php#60, mod/folder/mod_form.php#46, mod/folder/version.php#27
+
+`MDL-83985 mod_forum: change name to 1333 chars`
+This touches mod/forum/db/install.xml#2, mod/forum/db/install.xml#12, mod/forum/db/upgrade.php#62, mod/forum/mod_form.php#49, mod/forum/version.php#27
