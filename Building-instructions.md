@@ -1,4 +1,4 @@
-* In the first commit, in .github/workflows/push.yml add - MOODLE_405_STABLE_CABI to branches-ignore: to avoid having full Github Action runs at every push. It would consume away your given time in fast time. Raise the $version in version.php. Adopt the $release in version.php.
+* In the first commit, in .github/workflows/push.yml add - MOODLE_405_STABLE-CABI to branches-ignore: to avoid having full Github Action runs at every push. It would consume away your given time in fast time. Raise the $version in version.php. Adopt the $release in version.php.
 
 Implement all commits. Commit messages are
 
