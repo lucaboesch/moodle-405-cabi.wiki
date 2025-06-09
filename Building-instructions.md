@@ -22,3 +22,6 @@ This touches mod/book/db/install.xml#2, mod/book/db/install.xml#11, mod/book/db/
 
 `MDL-83985 mod_choice: change name to 1333 chars`
 This touches mod/choice/db/install.xml#2, mod/choice/db/install.xml#11, mod/choice/db/upgrade.php#43, mod/choice/mod_form.php#25, mod/choice/version.php#27
+
+`MDL-83985 mod_data: change name to 1333 chars`
+This touches mod/data/db/install.xml#2, mod/data/db/install.xml#11, mod/choice/db/upgrade.php#43, mod/choice/db/upgrade.php#77, mod/data/mod_form.php#25, mod/data/version.php#27
