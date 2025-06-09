@@ -9,10 +9,10 @@ in this commit, change $version and $release in version.php and modify .github/w
 This touches badges/classes/form/badge.php#61, badges/classes/form/badge.php#105, course/editsection_form.php#40, course/format/classes/local/sectionactions.php#355, course/format/classes/local/sectionactions.php#356, course/format/tests/local/sectionactions_test.php#649, lib/db/install.xml#2, lib/db/install.xml#383, lib/db/install.xml#1994, lib/db/install.xml#2146, lib/db/install.xml#3175, lib/db/install.xml#3181, lib/db/upgrade.php
 
 `MDL-83985 tool_recyclebin: change module names to 1333 chars`
-This touches admin/tool/recyclebin/db/install.xml, admin/tool/recyclebin/db/upgrade.php, admin/tool/recyclebin/version.php
+This touches admin/tool/recyclebin/db/install.xml#2, admin/tool/recyclebin/db/install.xml#13, admin/tool/recyclebin/db/install.xml#28, admin/tool/recyclebin/db/install.xml#29, admin/tool/recyclebin/db/upgrade.php, admin/tool/recyclebin/version.php#27
 
 `MDL-83985 mod_assign: change name to 1333 chars`
-This touches mod/assign/db/install.xml, mod/assign/db/upgrade.php, mod/assign/mod_form.php, mod/assign/version.php
+This touches mod/assign/db/install.xml#2, mod/assign/db/install.xml#11, mod/assign/db/upgrade.php#115, mod/assign/mod_form.php#57, mod/assign/version.php#28
 
 `MDL-83985 mod_bigbluebuttonbn: change name to 1333 chars`
 This touches mod/bigbluebuttonbn/db/install.xml, mod/bigbluebuttonbn/db/upgrade.php, mod/bigbluebuttonbn/version.php
