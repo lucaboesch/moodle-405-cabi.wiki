@@ -21,4 +21,4 @@ This touches mod/bigbluebuttonbn/db/install.xml#2, mod/bigbluebuttonbn/db/instal
 This touches mod/book/db/install.xml#2, mod/book/db/install.xml#11, mod/book/db/install.xml#32, mod/book/db/upgrade.php#31, mod/book/db/upgrade.php#45, mod/book/edit_form.php#59, mod/book/edit_form.php#62, mod/book/mod_form.php#48, mod/book/version.php#28
 
 `MDL-83985 mod_choice: change name to 1333 chars`
-This touches mod/choice/db/install.xml, mod/choice/db/upgrade.php, mod/choice/mod_form.php, mod/choice/version.php
+This touches mod/choice/db/install.xml#2, mod/choice/db/install.xml#11, mod/choice/db/upgrade.php#43, mod/choice/mod_form.php#25, mod/choice/version.php#27
